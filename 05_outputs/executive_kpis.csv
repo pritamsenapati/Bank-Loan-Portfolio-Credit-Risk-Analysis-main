@@ -1,0 +1,16 @@
+metric,value
+Total loans,38576.0
+Unique IDs,38576.0
+Total funded,435757075.0
+Total received,473070933.0
+Average interest rate,0.12048831397760262
+Average DTI,0.13327433119037743
+Fully Paid,32145.0
+Charged Off,5333.0
+Current,1098.0
+Resolved loans,37478.0
+Resolved default rate,0.14229681413095682
+Resolved funded,416890575.0
+Resolved received,448871019.0
+Resolved net return,31980444.0
+Resolved accounting ROI,0.07671184219024381

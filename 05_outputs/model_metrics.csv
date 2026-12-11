@@ -1,0 +1,16 @@
+metric,value,note
+Train-CV ROC-AUC,0.6939989018318723,training CV
+Validation ROC-AUC,0.6942379082645546,Sep-Oct validation
+Validation Brier,0.12050814926624298,raw probabilities retained
+Final Test ROC-AUC,0.7237610321976052,untouched Nov-Dec test
+Final Test Brier,0.11725804209709167,untouched Nov-Dec test
+Validation-selected threshold,0.16,selected before final test
+Test approval rate,0.6932230990855568,PD < 0.16
+Approved-test actual default rate,0.09107336465486086,descriptive on test
+Decision cost @ 0.50,7191821.25,"LGD 45%, FP cost 9%"
+Decision cost @ 0.16,4600170.0,"LGD 45%, FP cost 9%"
+Simulated decision-cost savings,2591651.25,vs naive 0.50
+Simulated decision-cost reduction,0.3603609099711704,vs naive 0.50
+Modeled EL @ 0.50,6550980.721964221,approved-book expected loss
+Modeled EL @ 0.16,2529964.5064645447,approved-book expected loss
+Modeled EL reduction,0.6138037014851772,scenario comparison
